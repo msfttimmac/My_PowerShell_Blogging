@@ -1,4 +1,4 @@
-
+# Parameters
 param (
     [string]$AdminUPN = "<your_admin_account>@domain.com",
     [string]$StorageAccountName = "<your_storage_account>",
